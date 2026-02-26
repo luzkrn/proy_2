@@ -1,0 +1,34 @@
+
+*{
+    margin: 5px;
+    padding: 10px;
+    border: 0px;
+}
+body{
+    background-color: #608288;
+    padding: 2px;
+
+}
+header{
+    background-color: #606E88;
+    width: auto;
+    height: 50px;
+}
+
+nav{
+    background-color: #666088;
+}
+
+section{
+    background-color: #886660;
+    width: auto;
+    height: 100px;
+}
+
+aside{
+    background-color: #828860;
+}
+
+footer{ 
+    background-color: #5C9790;
+}

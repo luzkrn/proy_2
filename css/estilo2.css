@@ -1,0 +1,96 @@
+
+*{
+    margin: 5px;
+    padding: 7px;
+}
+body{
+    background-color: #4BC49B;
+}
+.padre{
+    background-color: #63B2FF; ;
+    padding: 7px;
+    width: auto;
+    height: 650px;
+}
+.titulo{
+    background-color: #EB84D6;
+}
+.menu{
+    background-color: #B163FF
+}
+.contenido{
+    background-color: #FFB163;
+    width: auto;
+    height: 500px;
+}
+.pie{
+    background-color: #B1FF63;
+}
+.c1{
+    background-color: #AB2B78;
+    width: 50px;
+    height: 50px;
+    position: fixed;
+    /*top: 50px;
+    left: 100px;*/
+    bottom: 70px;
+    right: 50px;
+}
+.c2{
+    background-color: #BDF909;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 100px;
+    right: 100px;
+}
+.c3{
+    background-color: #2BAB5E;
+    width: 50px;
+    height: 50px;
+    position: relative;
+    top: 50px;
+}
+.c4{
+    background-color: #2B38AB;
+    width: 50px;
+    height: 50px;
+    /*position: relative;
+    top:0px;
+    left: 200px;*/
+    position: sticky;
+    top: 50px;
+}
+.c22{
+    background-color: #F376C5;
+    width: auto;
+    height: 30px;
+}
+.tarea{
+    background-color: #BDF909;
+    width: 170px;
+    height: 150px;
+    position: relative;
+}
+.ojo{
+    background-color: #423A06;
+    border-radius: 50px;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+}
+.ojoo{
+    background-color: #423A06;
+    border-radius: 50px;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 10px;
+    left: 100px;
+}
+.boca{
+    background-color: #423A06;
+    position: absolute;
+    bottom: 30px;
+    width:150px;
+}
